@@ -1,0 +1,11 @@
+
+PRODUCTION FAILURE SIMULATION REPORT
+====================================
+
+Successes : 6
+Failures  : 3
+Retries   : 0
+
+Status : PASSED
+
+====================================
